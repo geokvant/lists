@@ -12,7 +12,7 @@ wget -O /etc/dnsmasq.d/dotru-dnsmasq.list https://raw.githubusercontent.com/geok
 # ADD netbird api record to dnsmasq resolver
 wget -O /etc/dnsmasq.d/netbird-dnsmasq.list https://raw.githubusercontent.com/geokvant/lists/refs/heads/main/dnsmasq/netbird-dnsmasq.list
 # ADD pron domains record to dnsmasq resolver
-wget -O /etc/dnsmasq.d/pron-dnsmasq.list https://raw.githubusercontent.com/geokvant/lists/refs/heads/main/dnsmasq/pron-dnsmasq.list
+#wget -O /etc/dnsmasq.d/pron-dnsmasq.list https://raw.githubusercontent.com/geokvant/lists/refs/heads/main/dnsmasq/pron-dnsmasq.list
 # ADD vpn1440tk-ingress records to dnsmasq resolver
 wget -O /etc/dnsmasq.d/vpn1440tk-dnsmasq.list https://raw.githubusercontent.com/geokvant/lists/refs/heads/main/dnsmasq/vpn1440tk-dnsmasq.list
 # ADD Domains to ignore (IPv6) AAAA records to dnsmasq resolver
